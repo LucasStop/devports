@@ -48,3 +48,5 @@ lefthook install
 ## Licença
 
 [MIT](LICENSE)
+
+<!-- copilot review billing test, descartar -->
